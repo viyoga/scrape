@@ -57,16 +57,14 @@ def cmd_epub(args):
 
 
 def cmd_package(args):
-    titles = None
+    title_map = args.title_map
     if args.titles_from_manifest:
-        titles = manifest_titles(read_json(args.titles_from_manifest, {}))
+        title_map = manifest_titles(read_json(args.titles_from_manifest, {}))
     result = packagemod.package(
         src=args.inp, out=args.out, slug=args.slug, title=args.title, author=args.author,
         book=args.book, summary=args.summary or "", chapters=args.chapters, r18=args.r18 or "",
-        title_map=args.title_map, overwrite=args.overwrite,
+        title_map=title_map, overwrite=args.overwrite,
     )
-    if titles:
-        pass
     print(json.dumps(result, indent=2))
     return 0
 
