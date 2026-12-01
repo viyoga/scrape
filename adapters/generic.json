@@ -1,0 +1,22 @@
+{
+  "name": "generic",
+  "domains": [],
+  "url_template": "{base}/chapter-{n}",
+  "content_start": [],
+  "content_end": [
+    "<footer",
+    "id=\"comments",
+    "class=\"comments",
+    "class=\"sharedaddy",
+    "class=\"post-navigation",
+    "class=\"chapter-nav",
+    "class=\"nav-links"
+  ],
+  "title_patterns": [
+    "<h1[^>]*>(.*?)</h1>",
+    "<title[^>]*>(.*?)</title>"
+  ],
+  "strip_tags": ["script", "ins", "iframe", "style", "form"],
+  "drop_patterns": [],
+  "watermark_patterns": []
+}

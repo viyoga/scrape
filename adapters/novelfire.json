@@ -1,0 +1,24 @@
+{
+  "name": "novelfire",
+  "domains": ["novelfire.net", "novelfire.com", "www.novelfire.net"],
+  "url_template": "{base}/book/{slug}/chapter-{n}",
+  "content_start": [
+    "id=\"content\"",
+    "class=\"chapter-content\"",
+    "class=\"entry-content\""
+  ],
+  "content_end": [
+    "<div class=\"box-notification",
+    "class=\"chapter-nav",
+    "id=\"chapter-nav",
+    "class=\"comments-area",
+    "<footer"
+  ],
+  "title_patterns": [
+    "<span[^>]*class=\"[^\"]*chapter-title[^\"]*\"[^>]*>(.*?)</span>",
+    "<h1[^>]*>(.*?)</h1>"
+  ],
+  "strip_tags": ["script", "ins", "iframe", "style"],
+  "drop_patterns": ["novelfire"],
+  "watermark_patterns": ["novelfire(?:\\.net|\\.com)?"]
+}

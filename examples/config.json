@@ -1,0 +1,50 @@
+{
+  "fetch": {
+    "adapter": "novelphoenix",
+    "base": "https://novelphoenix.com",
+    "slug": "my-novel",
+    "start": 1,
+    "end": 120,
+    "out": "~/.local/share/scrape/work/my-novel",
+    "workers": 4,
+    "delay": 1.5,
+    "browser": "auto"
+  },
+  "clean": {
+    "in": "~/.local/share/scrape/work/my-novel/raw",
+    "out": "~/.local/share/scrape/work/my-novel/clean",
+    "adapter": "novelphoenix",
+    "min_chars": 300
+  },
+  "package": {
+    "in": "~/.local/share/scrape/work/my-novel/clean",
+    "out": "/data/data/com.termux/files/home/viyoga-repo/content/my-novel",
+    "slug": "my-novel",
+    "title": "My Novel",
+    "author": "Someone",
+    "book": 49,
+    "summary": "One or two sentences.",
+    "chapters": "120 ch",
+    "r18": "3,14-16"
+  },
+  "register": {
+    "repo": "/data/data/com.termux/files/home/viyoga-repo",
+    "slug": "my-novel"
+  },
+  "verify": {
+    "repo": "/data/data/com.termux/files/home/viyoga-repo",
+    "slug": "my-novel",
+    "expected": 120,
+    "build": true
+  },
+  "publish": {
+    "repo": "/data/data/com.termux/files/home/viyoga-repo",
+    "paths": [
+      "content/my-novel",
+      "templates/v.html",
+      "templates/index.html"
+    ],
+    "message": "Add My Novel (120 ch, Book 49)",
+    "push": true
+  }
+}

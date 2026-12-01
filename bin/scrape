@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+SELF=$(readlink -f "$0" 2>/dev/null || echo "$0")
+DIR=$(cd "$(dirname "$SELF")" && pwd)
+exec python3 "$DIR/../scrape_cli.py" "$@"

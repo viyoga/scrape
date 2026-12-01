@@ -1,0 +1,25 @@
+{
+  "name": "novelphoenix",
+  "domains": ["novelphoenix.com", "www.novelphoenix.com"],
+  "url_template": "{base}/novel/{slug}/chapter-{n}",
+  "content_start": [
+    "id=\"content\"",
+    "class=\"chapter-content\"",
+    "class=\"entry-content\""
+  ],
+  "content_end": [
+    "<div class=\"box-notification",
+    "<div data-chapter-ad",
+    "<div class=\"chapternav",
+    "class=\"chapternav",
+    "id=\"chapter-nav",
+    "<footer"
+  ],
+  "title_patterns": [
+    "<span[^>]*class=\"[^\"]*chapter-title[^\"]*\"[^>]*>(.*?)</span>",
+    "<h1[^>]*>(.*?)</h1>"
+  ],
+  "strip_tags": ["script", "ins", "iframe", "style"],
+  "drop_patterns": ["novelphoenix"],
+  "watermark_patterns": ["novelphoenix(?:\\.com)?"]
+}
